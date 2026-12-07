@@ -1,0 +1,16 @@
+6) lanuch the application
+
+        Terminal-1
+        **********
+        > cd advanced
+        > cd backend
+        > python -m uvicorn main:app --reload
+
+        Terminal-2
+        **********
+        > cd advanced
+        > source venv/bin/activate
+        > cd frontend
+        > streamlit run app.py
+            (or)
+        > python -m streamlit run app.py
